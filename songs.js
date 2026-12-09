@@ -10,6 +10,7 @@
 */
 
 window.songCatalog = [
+  {"id":"dawn","title":"Dawn","image":"https://img.youtube.com/vi/65cniJNfZyw/hqdefault.jpg","link":"https://www.youtube.com/watch?v=65cniJNfZyw","language":"English","featured":true},
   {"id":"olivia","title":"Olivia","alternateTitle":"اولیویا","image":"https://img.youtube.com/vi/3549mSoLwHs/hqdefault.jpg","link":"https://www.youtube.com/watch?v=3549mSoLwHs","language":"English","featured":true},
   {"id":"delaram","title":"دلارام","alternateTitle":"Delaram","image":"https://img.youtube.com/vi/rCX1NrRYv90/hqdefault.jpg","link":"https://www.youtube.com/watch?v=rCX1NrRYv90","language":"Persian","featured":true},
   {"id":"the-player","title":"The Player","alternateTitle":"","image":"https://img.youtube.com/vi/7u_SIbn5dvo/hqdefault.jpg","link":"https://www.youtube.com/watch?v=7u_SIbn5dvo","language":"English","featured":true},

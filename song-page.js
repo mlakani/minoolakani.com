@@ -28,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "begoo-mano-doost-dari.html": "https://www.youtube.com/watch?v=ficN_pDo5fA",
     "hese-naab.html": "https://www.youtube.com/watch?v=PPXv0jFVqnI",
     "rade-paye-to.html": "https://www.youtube.com/watch?v=XYZINlBfOHA",
+    "dawn.html": "https://www.youtube.com/watch?v=65cniJNfZyw",
     "olivia.html": "https://www.youtube.com/watch?v=3549mSoLwHs",
     "delaram.html": "https://www.youtube.com/watch?v=rCX1NrRYv90",
     "ghashangtarin-dalil.html": "https://www.youtube.com/watch?v=du96L0PgQCo",
