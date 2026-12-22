@@ -26,7 +26,7 @@
     .sleep-note { font:400 .86rem/1.5 Arial,sans-serif; margin:18px 0 0; color:#f9e6c7; }
     .sleep-note strong { display:block; margin:0 0 5px; font-weight:700; color:#fff4db; }
     .sleep-illustration { min-width:0; min-height:280px; border-radius:20px; position:relative; overflow:hidden; display:grid; place-items:center; background:radial-gradient(ellipse at 50% 51%,#63738a5e,transparent 66%),linear-gradient(150deg,#0e182b,#1d3450); border:1px solid #c6a27a5e; }
-    .sleep-illustration svg { display:block; width:min(100%,322px); height:auto; aspect-ratio:1; }
+    .sleep-portrait { display:block; width:min(100%,320px); height:auto; max-height:428px; object-fit:contain; border-radius:14px; margin:18px auto 9px; }
     .sleep-caption { color:#e5cda9; font-size:.82rem; letter-spacing:.13em; text-align:center; line-height:1.6; padding:0 15px 22px; margin:0; }
     .sleep-topics { padding:clamp(35px,6vw,76px) 0 0; }
     .sleep-topics h2 { text-align:center; color:#f5e6c8; font:600 clamp(1.9rem,3.3vw,3rem)/1.1 "Cormorant Garamond",Georgia,serif; margin:8px 0 22px; }
@@ -37,7 +37,7 @@
     .sleep-card p { color:#e5e0d4; line-height:1.65; font-size:.95rem; margin:0; }
     .sleep-end { text-align:center; padding-top:clamp(35px,6vw,65px); }
     .sleep-return { display:inline-block; margin-top:22px; color:#ecd5ad; text-decoration:underline; font-size:.95rem; }
-    @media(max-width:760px) { .sleep-hero { grid-template-columns:1fr; } .sleep-illustration { min-height:230px; } .sleep-illustration svg { width:min(100%,235px); } .sleep-grid { grid-template-columns:1fr; } }
+    @media(max-width:760px) { .sleep-hero { grid-template-columns:1fr; } .sleep-illustration { min-height:230px; } .sleep-portrait { width:min(100%,280px); max-height:380px; } .sleep-grid { grid-template-columns:1fr; } }
     @media(max-width:420px) { .sleep-page { padding-inline:14px; } .sleep-hero { padding:24px 19px; border-radius:18px; } .sleep-button { width:100%; padding:12px 14px; } .sleep-illustration { min-height:200px; } }
   </style>
 </head>
@@ -59,16 +59,8 @@
           <p class="sleep-note"><strong>Opinions expressed are my own and are not those of Mattress Firm.</strong> This is a personal educational resource, not an official Mattress Firm website or medical advice. <span>#MattFirmFamily</span></p>
         </div>
         <div class="sleep-illustration">
-          <svg viewBox="0 0 320 320" aria-hidden="true" focusable="false">
-            <defs><radialGradient id="moonGlow"><stop stop-color="#ffdda7" stop-opacity=".25"/><stop offset="1" stop-color="#ffdda7" stop-opacity="0"/></radialGradient><linearGradient id="moonGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d0"/><stop offset="1" stop-color="#ddb178"/></linearGradient></defs>
-            <circle cx="164" cy="147" r="130" fill="url(#moonGlow)"/>
-            <circle cx="164" cy="147" r="109" fill="none" stroke="#e5bf8c" stroke-opacity=".35" stroke-width="1"/>
-            <circle cx="164" cy="147" r="92" fill="none" stroke="#e5bf8c" stroke-opacity=".22" stroke-width="1"/>
-            <path d="M179 67a82 82 0 1 0 66 117A82 82 0 0 1 179 67Z" fill="url(#moonGold)"/>
-            <g fill="#ffe5b7"><path d="M229 70l2.5 9.5 9.5 2.5-9.5 2.5-2.5 9.5-2.5-9.5-9.5-2.5 9.5-2.5Z"/><path d="M73 91l1.5 5.5 5.5 1.5-5.5 1.5-1.5 5.5-1.5-5.5-5.5-1.5 5.5-1.5Z"/><circle cx="251" cy="129" r="2"/><circle cx="96" cy="53" r="2"/><circle cx="64" cy="177" r="2"/><circle cx="208" cy="239" r="2"/></g>
-            <path d="M37 249c47-13 64 12 106 1 51-13 76-3 140-9M49 267c55-14 65 13 116 1 48-12 72-3 105-7" stroke="#ebc99f" stroke-opacity=".57" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-          </svg>
-          <p class="sleep-caption">Rest · Well-being · A gentler tomorrow</p>
+          <img class="sleep-portrait" src="https://mattress4sleep.com/about-minoo.jpg" alt="Minoo Lakani, Sleep Educator" width="640" height="853" decoding="async" fetchpriority="high">
+          <p class="sleep-caption">Minoo Lakani · Sleep Educator</p>
         </div>
       </section>
       <section class="sleep-topics" aria-labelledby="sleep-topics-title">
