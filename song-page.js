@@ -7,6 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const footer = document.querySelector("footer");
 
   const youtubeByPage = {
+    "yaldaa.html": "https://www.youtube.com/watch?v=3qbMC8qIvHM",
+    "the-color-of-peace.html": "https://www.youtube.com/watch?v=M8PYM94OfJI",
+    "aramesh.html": "https://www.youtube.com/watch?v=Qg5UKg9HTVE",
     "the-player.html": "https://www.youtube.com/watch?v=7u_SIbn5dvo",
     "chashm-be-raah.html": "https://www.youtube.com/watch?v=TKLhv2MNVok",
     "havasraan.html": "https://www.youtube.com/watch?v=s8l7hTTNRqc",
