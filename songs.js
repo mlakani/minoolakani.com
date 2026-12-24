@@ -10,6 +10,9 @@
 */
 
 window.songCatalog = [
+  {"id":"yaldaa","title":"یلدا","alternateTitle":"Yaldaa","image":"https://img.youtube.com/vi/3qbMC8qIvHM/hqdefault.jpg","link":"https://www.youtube.com/watch?v=3qbMC8qIvHM","language":"Persian","featured":true},
+  {"id":"the-color-of-peace","title":"The Color of Peace","alternateTitle":"","image":"https://img.youtube.com/vi/M8PYM94OfJI/hqdefault.jpg","link":"https://www.youtube.com/watch?v=M8PYM94OfJI","language":"English","featured":true},
+  {"id":"aramesh","title":"آرامش","alternateTitle":"Aramesh","image":"https://img.youtube.com/vi/Qg5UKg9HTVE/hqdefault.jpg","link":"https://www.youtube.com/watch?v=Qg5UKg9HTVE","language":"Persian","featured":true},
   {"id":"dawn","title":"Dawn","image":"https://img.youtube.com/vi/65cniJNfZyw/hqdefault.jpg","link":"https://www.youtube.com/watch?v=65cniJNfZyw","language":"English","featured":true},
   {"id":"olivia","title":"Olivia","alternateTitle":"اولیویا","image":"https://img.youtube.com/vi/3549mSoLwHs/hqdefault.jpg","link":"https://www.youtube.com/watch?v=3549mSoLwHs","language":"English","featured":true},
   {"id":"delaram","title":"دلارام","alternateTitle":"Delaram","image":"https://img.youtube.com/vi/rCX1NrRYv90/hqdefault.jpg","link":"https://www.youtube.com/watch?v=rCX1NrRYv90","language":"Persian","featured":true},
