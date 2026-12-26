@@ -10,6 +10,7 @@
 */
 
 window.songCatalog = [
+  {"id":"eshgham-haroomet","title":"عشقم حرومت","alternateTitle":"Eshgham Haroomet — Dean Farnoush","image":"https://img.youtube.com/vi/rBMi-viBb3Q/hqdefault.jpg","link":"https://www.youtube.com/watch?v=rBMi-viBb3Q","language":"Persian","featured":true,"artist":"Dean Farnoush","credit":"Lyrics, music and vocals: Dean Farnoush. Music video production, visual direction and remixing: Minoo Lakani."},
   {"id":"yaldaa","title":"یلدا","alternateTitle":"Yaldaa","image":"https://img.youtube.com/vi/3qbMC8qIvHM/hqdefault.jpg","link":"https://www.youtube.com/watch?v=3qbMC8qIvHM","language":"Persian","featured":true},
   {"id":"the-color-of-peace","title":"The Color of Peace","alternateTitle":"","image":"https://img.youtube.com/vi/M8PYM94OfJI/hqdefault.jpg","link":"https://www.youtube.com/watch?v=M8PYM94OfJI","language":"English","featured":true},
   {"id":"aramesh","title":"آرامش","alternateTitle":"Aramesh","image":"https://img.youtube.com/vi/Qg5UKg9HTVE/hqdefault.jpg","link":"https://www.youtube.com/watch?v=Qg5UKg9HTVE","language":"Persian","featured":true},
