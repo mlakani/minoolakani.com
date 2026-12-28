@@ -10,6 +10,7 @@
 */
 
 window.songCatalog = [
+  {"id":"happy-new-year-america","title":"Happy New Year, America!","alternateTitle":"","image":"https://img.youtube.com/vi/FIb5E91ABIE/hqdefault.jpg","link":"https://www.youtube.com/watch?v=FIb5E91ABIE","language":"English","featured":true,"artist":"Minoo Lakani","credit":"Lyrics and production by Minoo Lakani."},
   {"id":"eshgham-haroomet","title":"عشقم حرومت","alternateTitle":"Eshgham Haroomet — D. Farnoosh","image":"https://img.youtube.com/vi/rBMi-viBb3Q/hqdefault.jpg","link":"https://www.youtube.com/watch?v=rBMi-viBb3Q","language":"Persian","featured":true,"artist":"D. Farnoosh","credit":"Lyrics, music and vocals: D. Farnoosh. Music video production, visual direction and remixing: Minoo Lakani."},
   {"id":"yaldaa","title":"یلدا","alternateTitle":"Yaldaa","image":"https://img.youtube.com/vi/3qbMC8qIvHM/hqdefault.jpg","link":"https://www.youtube.com/watch?v=3qbMC8qIvHM","language":"Persian","featured":true},
   {"id":"the-color-of-peace","title":"The Color of Peace","alternateTitle":"","image":"https://img.youtube.com/vi/M8PYM94OfJI/hqdefault.jpg","link":"https://www.youtube.com/watch?v=M8PYM94OfJI","language":"English","featured":true},
