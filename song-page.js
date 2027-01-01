@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const youtubeByPage = {
     "happy-new-year-america.html": "https://www.youtube.com/watch?v=FIb5E91ABIE",
-    "eshgham-haroomet.html": "https://www.youtube.com/watch?v=CGMMXq2Aw1Y",
+    "eshgham-haroomet.html": "https://www.youtube.com/watch?v=_A55NKdRx24",
     "yaldaa.html": "https://www.youtube.com/watch?v=3qbMC8qIvHM",
     "the-color-of-peace.html": "https://www.youtube.com/watch?v=M8PYM94OfJI",
     "aramesh.html": "https://www.youtube.com/watch?v=Qg5UKg9HTVE",
